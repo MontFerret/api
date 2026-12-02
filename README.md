@@ -330,3 +330,8 @@ JSON document. A nil `*Content` serializes as `null`. A present content object w
 `Data` has `"data":null`; a non-nil empty byte slice has `"data":""`. All descriptor fields
 remain present, including unknown length. Old JSON keys are not emitted. Live output
 handles must not be serialized, and marshaling must never consume them.
+
+## Development
+
+See the [development guide](docs/development.md) to choose checks for
+portable contracts and [REVIEW.md](REVIEW.md) for review and evidence.
